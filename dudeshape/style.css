@@ -1,0 +1,368 @@
+*{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    scroll-behavior: smooth;
+    line-height: 150%;
+}
+body {
+  background-color:#fcfbff;
+}
+.container {
+    padding-top: 44px;
+    padding-left: 120px;
+    width: 1200px;
+    height: 616px;
+}
+
+a {
+    color: black;      
+    text-decoration: none;  
+}
+.head {
+    display: flex;
+    gap: 230px;
+}
+
+.navigation {
+    font-size: 20px;
+    align-items: center;
+    display: flex;      
+    gap: 100px;
+}
+
+.main {
+    padding-top: 30px;
+    display: flex;
+
+}
+
+.First {
+    padding-top: 45px;
+    padding-left: 100px;
+}
+
+.native{
+    font-size: 56px;
+}
+
+.Text{
+    font-size: 20px;
+    width: 488px;
+    height: 75px;
+}
+
+.exp{
+    color: #154444;
+    background: white;
+    padding-top: 15px;
+    padding-left: 16px;
+    width: 110px;
+    height: 41px;
+
+
+}
+
+.First {
+    width: 1200px;
+    height: 560px;
+    color: white;
+    background: #154444;
+}
+
+.sponsor{
+    padding-top: 150px;
+    padding-left: 178px;
+    width: 1082.0020751953125px;
+    height: 133.9720916748047px;
+
+}
+
+.companies{
+    color: #154444;
+    text-align: center;
+}
+.sponsor-icons a {
+    text-decoration: none;
+}
+.sponsor-icons {
+    padding-top: 40px;
+    display: flex;      
+    gap: 116px;
+}
+
+.about{
+    display: flex;
+    width: 1167.9708251953125px;
+    height: 612.211669921875px;
+    padding: 136px;
+
+}
+
+.back{
+    background: #dee4e2;
+    position: absolute;
+    width: 631.2431640625px;
+    height: 586.211669921875px;
+    z-index: -1;
+}   
+.text-about{
+    padding-left: 60px;
+}
+.best{
+    padding-top: 40px;
+    padding-left: 60px;
+    width: 230px;
+    height: 92px;
+
+}
+.secure{
+    padding-top: 20px;
+    padding-left: 60px;
+    width: 230px;
+    height: 92px;
+}
+.shpping{
+    padding-top: 20px;
+    padding-left: 60px;
+    width: 230px;
+    height: 92px;
+}
+.img-best{
+    margin-top: 30px;
+    position: absolute;
+    margin-left: -60px;
+}
+.img-secure{
+    margin-top: 30px;
+    position: absolute;
+    margin-left: -60px;
+}
+.img-shpping{
+    margin-top: 30px;
+    position: absolute;
+    margin-left: -60px;
+}
+
+.Furniture{
+    width: 1200px;
+    height: 584.8763427734375px;
+    padding-left: 120px;
+}
+
+.Our_popular{
+    font-size: 18px;
+    width: 819.701904296875px;
+    height: 122.56190490722656px;
+}
+.botton{
+    margin-top: -60px;
+    position: absolute;
+    margin-left: 1100px;
+}
+
+.Pictures{
+    padding-top: 100px;
+    display: flex;
+    gap: 30px;
+}
+
+.dol {
+    color: #154444;
+    font-size: 30px;
+}
+
+.heart {
+    margin-top: -135px;
+    margin-left: 320px;
+}
+
+.buy {
+    margin-top: 35px;
+    margin-left: 300px;
+}
+
+.pic{
+    background: #ffffff;
+    width: 631.2431640625px;
+    height: 400px;
+    z-index: -1;
+    box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.05)
+}
+
+.all_furniture{
+    padding-top: 100px;
+    padding-left: 126px;
+}
+
+.head_all{
+    width: 720px;
+    height: 103.32501220703125px;
+    padding-left: 265px;
+}
+
+
+.all{
+    text-align: center;
+}
+.shop{
+    font-size: 24px;
+    display: flex;
+    gap: 30px;
+    justify-content: center
+}
+
+.room{
+    color:#154444
+}
+.category{
+    color:#919090;
+}
+
+.style{
+    color:#919090;
+}
+
+.choosing_room{
+    padding-top: 100px;
+    display: flex;
+}
+
+.line{
+    position: absolute;
+    margin-top: 60px;
+    margin-left: -360px;
+}
+
+.dark_green1{
+    position: absolute;
+    z-index: -1;
+    margin: -10px;
+}
+
+.dark_green2{
+    position: absolute;
+    z-index: -1;
+    margin-top: 315px;
+    margin-left: -180px;
+}
+
+.choosing{
+    padding-top: 30px;
+    padding-left: 100px;
+    display: grid;
+    grid-template-columns: 250px 250px;
+    grid-template-rows: 120px 120px 120px;
+}
+
+.text{
+    margin-top: -90px;
+    margin-left: 70px;
+}
+
+.img-ch{
+    margin-left: 25px;
+}
+.Office{
+    color: #dee4e2;
+}
+.Customers{
+    padding: 120px ;
+    display: flex;
+    width: 1200px;
+    height: 492.4248046875px;
+}
+
+.short{
+    padding-left: 15px;
+}
+.Customers_text{
+    font-size: 20px;
+    padding-left: 100px;
+    padding-top: 100px
+
+}
+
+.Man{
+    position: absolute;
+    margin-top: 400px;
+    margin-left: 660px;
+}
+
+.Customers_pic{
+    padding-left: 100px;
+}
+
+.cirkl{
+    position: absolute;
+    z-index: -1;
+    margin-left: -550px;
+}
+
+.subscribe {
+    margin-left: 120px;
+    width: 1200px;
+    height: 394.3199157714844px;
+    background: #F4F6F6;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+.subscribe_text{
+    width: 500px;
+    height: 164.000244140625px;
+}
+.enter{
+    position: absolute;
+    margin-left: -450px;
+    margin-top: 20px;
+}
+
+.register{
+    position: absolute;
+    margin-left: -150px;
+    margin-top: 7px;
+}
+
+.footer{
+    font-size: 20px;
+    padding: 100px;
+    color: #dee4e2;
+    margin-top: 100px;
+    margin-left: -7px ;
+    width: 1350px;
+    height: 400.00390625px;
+    background: #305f64;
+    display: flex;
+    gap: 100px;
+}
+
+.dude{
+    margin-top: 25px;
+    width: 300px;
+    height: 460.00390625px;
+}
+
+.take{
+
+}
+
+.footer-footer{
+
+    position: absolute;
+    margin-top: 350px;
+    margin-left: -100px;
+}
+.copy{
+    margin-left: 650px;
+}
+
+.footer-sub{
+    width: 400px;
+}
+
+.add{
+    position: absolute;
+    margin-left: -230px;
+    margin-top: 10px;
+}
